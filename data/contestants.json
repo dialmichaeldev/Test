@@ -1,0 +1,22 @@
+[
+  {
+    "id": "c1",
+    "name": "Alex Rivers",
+    "bio": "Singer-songwriter blending pop and soul.",
+    "photoUrl": "https://images.unsplash.com/photo-1544005313-94ddf0286df2?q=80&w=400&h=400&fit=crop&crop=faces"
+  },
+  {
+    "id": "c2",
+    "name": "Nova Beats",
+    "bio": "Dance crew with high-energy urban choreography.",
+    "photoUrl": "https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?q=80&w=400&h=400&fit=crop&crop=faces"
+  },
+  {
+    "id": "c3",
+    "name": "Mira Lee",
+    "bio": "Magician specializing in close-up illusions.",
+    "photoUrl": "https://images.unsplash.com/photo-1502685104226-ee32379fefbe?q=80&w=400&h=400&fit=crop&crop=faces"
+  }
+]
+
+
